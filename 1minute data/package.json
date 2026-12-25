@@ -1,0 +1,18 @@
+{
+  "name": "1minute-data",
+  "version": "1.0.0",
+  "description": "Fast, Affordable & Reliable Data Bundles - Ghana",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Static site - no build step'",
+    "lint": "echo 'no lint configured'",
+    "typecheck": "echo 'no typecheck configured'"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "paystack": "^2.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

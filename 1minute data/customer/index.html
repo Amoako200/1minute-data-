@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1MINUTE DATA - Fast, Affordable & Reliable Data Bundles</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head><body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">1MINUTE DATA</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="bundles.html">Bundles</a></li>
+        <li class="nav-item"><a class="nav-link" href="track-order.html">Track Order</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        <li class="nav-item"><a class="btn btn-primary ms-2" href="register.html">Register</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="hero text-center">
+  <div class="container">
+    <h1 class="display-4 fw-bold">Fast, Affordable & Reliable Data Bundles</h1>
+    <p class="lead">Buy MTN, Telecel & AirtelTigo data bundles instantly in Ghana.</p>
+    <a href="bundles.html" class="btn btn-light btn-lg">Buy Data</a>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Choose Your Network</h2>
+    <div class="row g-3 justify-content-center">
+      <div class="col-4 col-md-3 text-center"><a href="bundles.html?net=mtn" class="text-decoration-none"><img src="public/logos/mtn.png" alt="MTN" class="img-fluid" onerror="this.src='https://via.placeholder.com/120x60?text=MTN'"><p>MTN</p></a></div>
+      <div class="col-4 col-md-3 text-center"><a href="bundles.html?net=telecel" class="text-decoration-none"><img src="public/logos/telecel.png" alt="Telecel" class="img-fluid" onerror="this.src='https://via.placeholder.com/120x60?text=Telecel'"><p>Telecel</p></a></div>
+      <div class="col-4 col-md-3 text-center"><a href="bundles.html?net=airteltigo" class="text-decoration-none"><img src="public/logos/airteltigo.png" alt="AirtelTigo" class="img-fluid" onerror="this.src='https://via.placeholder.com/120x60?text=AirtelTigo'"><p>AirtelTigo</p></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Popular Bundles</h2>
+    <div class="row g-3" id="popular"></div>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Why 1MINUTE DATA?</h2>
+    <div class="row g-3">
+      <div class="col-md-4"><div class="p-3 border rounded">Fast delivery</div></div>
+      <div class="col-md-4"><div class="p-3 border rounded">Secure payments</div></div>
+      <div class="col-md-4"><div class="p-3 border rounded">No-expiry options</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Testimonials</h2>
+    <div class="row g-3">
+      <div class="col-md-4"><blockquote class="p-3 bg-white rounded shadow-sm">"Super fast delivery!" - Ama</blockquote></div>
+      <div class="col-md-4"><blockquote class="p-3 bg-white rounded shadow-sm">"Affordable bundles." - Kofi</blockquote></div>
+      <div class="col-md-4"><blockquote class="p-3 bg-white rounded shadow-sm">"Reliable service." - Yaa</blockquote></div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">FAQ</h2>
+    <div class="accordion" id="faq">
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#f1">How fast is delivery?</button></h2><div id="f1" class="accordion-collapse collapse show"><div class="accordion-body">Within minutes after payment.</div></div></div>
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#f2">Which networks supported?</button></h2><div id="f2" class="accordion-collapse collapse"><div class="accordion-body">MTN, Telecel, AirtelTigo.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container text-center">
+    <p>1MINUTE DATA &copy; 2026</p>
+    <a class="text-light me-3" href="#" id="tg">Telegram</a>
+    <a class="text-light" href="#" id="wa">WhatsApp</a>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/js/app.js"></script>
+</body></html>
